@@ -1,0 +1,18 @@
+<Project Sdk="Godot.NET.Sdk/4.5.1">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>MazeWars.Client</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Networking -->
+    <PackageReference Include="MessagePack" Version="2.5.140" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="8.0.0" />
+  </ItemGroup>
+
+  <!-- Link server DTOs via submodule -->
+  <ItemGroup>
+    <Compile Include="Shared/Server/Network/Models/*.cs" Link="Shared/NetworkModels/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

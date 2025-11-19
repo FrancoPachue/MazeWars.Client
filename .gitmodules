@@ -1,0 +1,3 @@
+[submodule "Shared/Server"]
+	path = Shared/Server
+	url = https://github.com/FrancoPachue/MazeWars.GameServer
